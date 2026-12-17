@@ -3,7 +3,7 @@ grpc = "1.86.0"
 protobuf = "4.37.0"
 gson = "2.15.0"
 tomcat-annotations = "6.0.53"
-spigot = "1.20.4-R0.1-SNAPSHOT"
+spigot = "26.3-R0.1-SNAPSHOT"
 powernukkitx = "3.0.8-SNAPSHOT"
 nukkit = "1.0-SNAPSHOT"
 
